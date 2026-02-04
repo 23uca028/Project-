@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Salon Booking</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: #8a5c07;
+            color: black;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #8a5c07;
+        }
+
+        .services {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 0;
+        }
+
+        .service {
+            background: #d3974a;
+            padding: 15px;
+            border-radius: 8px;
+            width: 30%;
+            text-align: center;
+        }
+
+        form {
+            margin-top: 30px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background: #8a5c07;
+            color: white;
+            border: none;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #b4800e;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #8f6b08;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HOUSE OF BARBER</h1>
+    <p>Book Your Style, Anytime</p>
+</header>
+
+<div class="container">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service">Haircut</div>
+        <div class="service">Facial</div>
+        <div class="service">Manicure</div>
+    </div>
+
+    <h2>Book an Appointment</h2>
+
+    <form id="bookingForm">
+        <label>Full Name</label>
+        <input type="text" id="name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" id="phone" required>
+
+        <label>Select Service</label>
+        <select id="service" required>
+            <option value="">-- Select --</option>
+            <option>Haircut</option>
+            <option>Facial</option>
+            <option>Manicure</option>
+        </select>
+
+        <label>Select Date</label>
+        <input type="date" id="date" required>
+
+        <label>Select Time</label>
+        <input type="time" id="time" required>
+
+        <button type="submit">Book Now</button>
+    </form>
+</div>
+
+<footer>
+    © 2026 HOB Salon
+</footer>
+
+<script>
+    document.getElementById("bookingForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        let name = document.getElementById("name").value;
+        let service = document.getElementById("service").value;
+        let date = document.getElementById("date").value;
+        let time = document.getElementById("time").value;
+
+        if (name && service && date && time) {
+            alert(
+                "Booking Confirmed!\n\n" +
+                "Name: " + name +
+                "\nService: " + service +
+                "\nDate: " + date +
+                "\nTime: " + time
+            );
+            document.getElementById("bookingForm").reset();
+        } else {
+            alert("Please fill all details");
+        }
+    });
+</script>
+
+</body>
+</html>

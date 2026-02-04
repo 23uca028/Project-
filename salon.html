@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GlowUp Salon</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fff;
+        }
+
+        /* Navbar */
+        nav {
+            background: #b6970c60;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            color: white;
+            margin: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+        }
+
+        nav ul li {
+            color: white;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') center/cover;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .hero a{
+            padding: 12px 30px;
+            font-size: 16px;
+            background: #c0870d9d;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* About */
+        .section {
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #80600b5d;
+            margin-bottom: 20px;
+        }
+
+        .section p {
+            max-width: 700px;
+            margin: auto;
+            color: #555;
+            font-size: 18px;
+        }
+
+        /* Services */
+        .services {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .service-box {
+            background: #f3d173;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+
+        .service-box h3 {
+            color: #c79712;
+        }
+
+        /* Why Choose Us */
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .feature {
+            width: 220px;
+            background: #ad8f09;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* CTA */
+        .cta {
+            background: #ad8f09;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .cta button {
+            background: white;
+            color: #ad8f09;
+            padding: 12px 30px;
+            border: none;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .cta a{
+            background: white;
+            color: #ad8f09;
+            padding: 12px 30px;
+            border: none;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h1>House Of Barber</h1>
+    <ul>
+        <a href="D:\Project\home.html">Home</a>
+        <a href="D:\Project\service.html">Services</a>
+        <a href="D:\Project\about.html">About</a>
+        <a href="D:\Project\contact.html">Contact</a>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+    <div>
+        <h2>Beauty Begins Here</h2>
+        <p>Professional care for your hair, skin & style</p>
+        <a href="D:\Project\salon1.html">Book Appointment</a>
+    </div>
+</section>
+
+<!-- About -->
+<section class="section">
+    <h2>About Us</h2>
+    <p>
+        GlowUp Salon offers premium beauty and grooming services delivered by
+        experienced professionals using high-quality products in a relaxing environment.
+    </p>
+</section>
+
+<!-- Services -->
+<section class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>Hair Styling</h3>
+            <p>Trendy haircuts & treatments</p>
+        </div>
+        <div class="service-box">
+            <h3>Facial & Skin</h3>
+            <p>Glow-enhancing skin care</p>
+        </div>
+        <div class="service-box">
+            <h3>Nail Care</h3>
+            <p>Manicure & Pedicure</p>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="section">
+    <h2>Why Choose Us</h2>
+    <div class="features">
+        <div class="feature">Expert Stylists</div>
+        <div class="feature">Quality Products</div>
+        <div class="feature">Hygienic & Safe</div>
+        <div class="feature">Affordable Prices</div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+    <h2>Ready for a Makeover?</h2>
+    <a href="D:\Project\salon1.html">Book Now</a>
+
+</section>
+
+<!-- Footer -->
+<footer>
+    © 2026 GlowUp Salon | All Rights Reserved
+</footer>
+
+<script>
+    function bookNow() {
+        alert("Redirect to booking page");
+    }
+</script>
+
+</body>
+</html>
